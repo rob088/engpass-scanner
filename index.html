@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Engpass-Scanner · WORK 2030</title>
+<meta name="description" content="Finde deine Nische: Tippe Interessen und Erfahrungen an und entdecke, welche Engpässe du mit KI lösen kannst. Aus dem Buch WORK 2030 von Robin Brandt.">
+<meta name="author" content="Robin Brandt">
+<meta name="theme-color" content="#040714">
+<meta property="og:title" content="Engpass-Scanner · WORK 2030">
+<meta property="og:description" content="Deine Interessen + deine Erfahrung = deine Nische. Finde heraus, welche Probleme du mit KI lösen kannst.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230e1030'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%2379e7f5' stroke-width='3'/%3E%3Cpath d='M32 32L50 20' stroke='%23ffd77a' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%23ffd77a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="space" aria-hidden="true"><canvas id="stars"></canvas><div class="nebula"></div><div class="grid"></div></div>
+
+<div class="app">
+  <header class="top">
+    <div class="brand"><span class="brand-icon" aria-hidden="true">◎</span><span>ENGPASS-SCANNER</span></div>
+    <div class="top-right">
+      <span class="status mono" id="statusLabel">BEREIT</span>
+      <button class="tool mono" id="langBtn" type="button" aria-label="Sprache wechseln">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- START -->
+    <section class="screen hero" id="screen-start">
+      <p class="eyebrow mono" data-i18n="heroEyebrow">WORK 2030 · MISSION 01</p>
+      <div class="radar" aria-hidden="true">
+        <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+        <div class="cross"></div><div class="sweep"></div>
+        <span class="blip b1"></span><span class="blip b2"></span><span class="blip b3"></span>
+      </div>
+      <h1><span data-i18n="heroTitle">Finde deine Nische.</span><span class="subtitle" data-i18n="heroSub">Deine Interessen + deine Erfahrung = dein Engpass, den du lösen kannst.</span></h1>
+      <p class="lead" data-i18n="heroLead">Jedes Business hat einen Engpass. Wer ihn löst, schafft Wert. Der Scanner verbindet, was du gern machst, mit dem, was du schon kannst, und zeigt dir 3 bis 5 konkrete Ideen, wie du mit KI Probleme für andere löst.</p>
+      <button class="launch" id="startBtn" type="button"><span data-i18n="start">Scan starten</span></button>
+      <ul class="facts mono">
+        <li data-i18n="fact1">3 Schritte · ca. 2 Minuten</li>
+        <li data-i18n="fact2">Läuft komplett in deinem Browser</li>
+        <li data-i18n="fact3">Keine Anmeldung, kein Tracking</li>
+      </ul>
+    </section>
+
+    <!-- STEP 1 -->
+    <section class="screen" id="screen-1" hidden>
+      <div class="progress" aria-hidden="true"><span style="width:33%"></span></div>
+      <p class="eyebrow mono"><span data-i18n="step">SCHRITT</span> 1 / 3</p>
+      <h2 data-i18n="s1Title">Was interessiert dich?</h2>
+      <p class="hint" data-i18n="s1Hint">Tippe alles an, was dir Spaß macht. Mehrfachauswahl ist möglich.</p>
+      <div class="chips" id="interestChips" role="group" aria-labelledby="s1"></div>
+      <label class="field"><span data-i18n="s1Free">Oder beschreib es selbst</span>
+        <textarea id="interestText" rows="2" maxlength="400" data-ph="s1Ph" placeholder="z. B. Oldtimer schrauben, Brettspiele, Camping …"></textarea></label>
+      <div class="nav"><button class="btn ghost" type="button" data-back="start" data-i18n="back">Zurück</button><button class="btn primary" type="button" data-next="2" data-i18n="next">Weiter</button></div>
+      <p class="warn" id="warn1" hidden data-i18n="warn1">Wähle mindestens ein Interesse oder schreib etwas dazu.</p>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="screen" id="screen-2" hidden>
+      <div class="progress" aria-hidden="true"><span style="width:66%"></span></div>
+      <p class="eyebrow mono"><span data-i18n="step">SCHRITT</span> 2 / 3</p>
+      <h2 data-i18n="s2Title">Was kannst du schon?</h2>
+      <p class="hint" data-i18n="s2Hint">Deine Stärken aus Job, Ausbildung und Alltag. Auch das, wofür andere dich um Hilfe bitten.</p>
+      <div class="chips" id="skillChips" role="group"></div>
+      <label class="field"><span data-i18n="s2Free">Dein Hintergrund</span>
+        <textarea id="skillText" rows="2" maxlength="400" data-ph="s2Ph" placeholder="z. B. 8 Jahre Pflege, Ausbildung im Büro, organisiere gern …"></textarea></label>
+      <label class="field"><span data-i18n="s2Posts">Worüber postest du, wem folgst du?</span>
+        <textarea id="postsText" rows="2" maxlength="400" data-ph="s2PostsPh" placeholder="z. B. poste Golfvideos, folge Fitness-Coaches und KI-Kanälen …"></textarea></label>
+      <label class="field"><span data-i18n="s2Social">Social-Media-Link (optional)</span>
+        <input id="socialLink" type="url" inputmode="url" maxlength="300" placeholder="https://…" autocomplete="off">
+        <small class="note" data-i18n="s2SocialNote">Der Scanner kann Profile nicht auslesen. Dein Link wird nur in den Analyse-Prompt für Grok übernommen, damit eine KI dort tiefer schauen kann, falls das Profil öffentlich ist.</small></label>
+      <div class="nav"><button class="btn ghost" type="button" data-back="1" data-i18n="back">Zurück</button><button class="btn primary" type="button" data-next="3" data-i18n="next">Weiter</button></div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="screen" id="screen-3" hidden>
+      <div class="progress" aria-hidden="true"><span style="width:100%"></span></div>
+      <p class="eyebrow mono"><span data-i18n="step">SCHRITT</span> 3 / 3</p>
+      <h2 data-i18n="s3Title">Wie willst du arbeiten?</h2>
+      <fieldset class="pref"><legend data-i18n="pFace">Gesicht vor der Kamera?</legend><div class="chips" data-pref="face">
+        <button class="chip" type="button" data-v="yes" aria-pressed="false" data-i18n="pFaceYes">Ja, gern</button>
+        <button class="chip" type="button" data-v="no" aria-pressed="false" data-i18n="pFaceNo">Lieber ohne Gesicht</button>
+        <button class="chip" type="button" data-v="any" aria-pressed="true" data-i18n="pAny">Egal</button></div></fieldset>
+      <fieldset class="pref"><legend data-i18n="pPlace">Wo möchtest du arbeiten?</legend><div class="chips" data-pref="place">
+        <button class="chip" type="button" data-v="local" aria-pressed="false" data-i18n="pLocal">Lokal vor Ort</button>
+        <button class="chip" type="button" data-v="online" aria-pressed="false" data-i18n="pOnline">Online</button>
+        <button class="chip" type="button" data-v="any" aria-pressed="true" data-i18n="pAny">Egal</button></div></fieldset>
+      <fieldset class="pref"><legend data-i18n="pOffer">Was möchtest du anbieten?</legend><div class="chips" data-pref="offer">
+        <button class="chip" type="button" data-v="service" aria-pressed="false" data-i18n="pService">Dienstleistung</button>
+        <button class="chip" type="button" data-v="product" aria-pressed="false" data-i18n="pProduct">Produkt / digital</button>
+        <button class="chip" type="button" data-v="any" aria-pressed="true" data-i18n="pAny">Egal</button></div></fieldset>
+      <fieldset class="pref"><legend data-i18n="pTime">Wie viel Zeit hast du pro Woche?</legend><div class="chips" data-pref="time">
+        <button class="chip" type="button" data-v="low" aria-pressed="false" data-i18n="pTimeLow">Bis 5 Stunden</button>
+        <button class="chip" type="button" data-v="mid" aria-pressed="false" data-i18n="pTimeMid">5 bis 15 Stunden</button>
+        <button class="chip" type="button" data-v="high" aria-pressed="false" data-i18n="pTimeHigh">Mehr als 15 Stunden</button>
+        <button class="chip" type="button" data-v="any" aria-pressed="true" data-i18n="pAny">Egal</button></div></fieldset>
+      <fieldset class="pref"><legend data-i18n="pBudget">Startbudget?</legend><div class="chips" data-pref="budget">
+        <button class="chip" type="button" data-v="low" aria-pressed="false" data-i18n="pBudgetLow">Möglichst ohne Kosten</button>
+        <button class="chip" type="button" data-v="mid" aria-pressed="false" data-i18n="pBudgetMid">Kleines Budget ist okay</button>
+        <button class="chip" type="button" data-v="any" aria-pressed="true" data-i18n="pAny">Egal</button></div></fieldset>
+      <div class="nav"><button class="btn ghost" type="button" data-back="2" data-i18n="back">Zurück</button><button class="btn primary" type="button" id="scanBtn" data-i18n="scan">Jetzt scannen</button></div>
+    </section>
+
+    <!-- SCANNING -->
+    <section class="screen scanning" id="screen-scan" hidden aria-live="polite">
+      <div class="radar big" aria-hidden="true">
+        <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+        <div class="cross"></div><div class="sweep fast"></div>
+      </div>
+      <p class="mono scanline" id="scanText">SCANNE INTERESSEN …</p>
+      <div class="bar"><span id="scanBar"></span></div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="screen results" id="screen-result" hidden>
+      <p class="eyebrow mono" data-i18n="resEyebrow">SCAN ABGESCHLOSSEN</p>
+      <h2 data-i18n="resTitle">Deine Nischen-Treffer</h2>
+      <div class="profile panel" id="profileBox"></div>
+      <div id="cards"></div>
+
+      <article class="panel combo" id="comboBox"></article>
+
+      <section class="panel prompt-box">
+        <h3 data-i18n="promptTitle">Tiefer gehen mit Grok</h3>
+        <p class="hint" data-i18n="promptHint">Dieser Prompt enthält deine Angaben. Kopiere ihn und füge ihn bei Grok ein, um eine persönliche Tiefenanalyse zu bekommen.</p>
+        <textarea id="promptOut" rows="9" readonly aria-label="Analyse-Prompt"></textarea>
+        <div class="nav"><button class="btn primary" type="button" id="copyBtn" data-i18n="copy">Prompt kopieren</button>
+        <a class="btn ghost" id="grokLink" href="https://grok.com/" target="_blank" rel="noopener" data-i18n="openGrok">Grok öffnen</a></div>
+        <p class="note" id="copyNote" aria-live="polite"></p>
+      </section>
+
+      <p class="disclaimer" data-i18n="disclaimer">Ehrlich gesagt: Das sind Ideen zum Testen, keine Garantie für Einkommen. Ob eine Nische trägt, zeigt sich erst in echten Gesprächen mit möglichen Kunden. Beispiele aus Posts sind Selbstaussagen der Autoren und wurden nicht unabhängig geprüft.</p>
+      <div class="nav"><button class="btn ghost" type="button" id="editBtn" data-i18n="edit">Angaben ändern</button><button class="btn ghost" type="button" id="restartBtn" data-i18n="restart">Neu starten</button></div>
+    </section>
+  </main>
+
+  <footer>
+    <p><span data-i18n="footerBook">Aus dem Buch WORK 2030 von Robin Brandt</span> · <a href="https://rob088.github.io/galaxy-handbuch/" data-i18n="footerLink">Galaxy-Handbuch</a></p>
+    <details class="legal"><summary data-i18n="legalTitle">Hinweis zu Daten</summary>
+      <p data-i18n="legalText">Dieses Tool läuft vollständig in deinem Browser. Deine Eingaben werden nicht an einen Server gesendet, nicht gespeichert und nicht ausgewertet. Es gibt keine Cookies, kein Tracking und keine externen Schriftarten oder Skripte. Wenn du den Analyse-Prompt bei Grok einfügst, gelten dort die Bedingungen des jeweiligen Anbieters.</p>
+    </details>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
