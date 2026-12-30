@@ -1,6 +1,6 @@
 /* Engpass-Scanner V2 – Offline-Cache */
-var CACHE = "engpass-scanner-v2.0";
-var ASSETS = ["./","./index.html","./style.css","./data.js","./stars.js","./scene.js","./app.js","./work.js","./manifest.json","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png"];
+var CACHE = "engpass-scanner-v2.1";
+var ASSETS = ["./","./index.html","./style.css","./data.js","./stars.js","./scene.js","./app.js","./work.js","./config.js","./sales.js","./manifest.json","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
 });

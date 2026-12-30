@@ -217,3 +217,40 @@ dialog{position:fixed;inset:0;margin:auto;height:fit-content;max-height:min(90dv
  .hero h1{font-size:2.3rem;margin-top:6px}
  #screen-1>.nav,#screen-2>.nav,#screen-3>.nav{position:static}
 }
+
+/* Buchangebot */
+.hero-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;margin-top:22px;width:100%}
+.hero-actions .launch{margin-top:0}
+.btn.book-cta{flex:0 1 auto;min-height:56px;border:1px solid rgba(255,216,138,.7);background:rgba(12,20,40,.88);color:var(--gold);text-align:center}
+.btn.book-cta:hover{background:rgba(255,216,138,.12)}
+.hero-book-wrap{width:100%;scroll-margin-top:12px}
+.book-sale{position:relative;margin:24px 0;padding:24px;text-align:center;border:1px solid rgba(255,216,138,.65);border-radius:14px;background:linear-gradient(145deg,rgba(40,35,51,.95),rgba(10,18,40,.95));box-shadow:0 12px 45px #0008,0 0 35px rgba(255,216,138,.08);scroll-margin-top:12px}
+.book-sale h2{font-size:clamp(1.45rem,4.5vw,2.05rem);line-height:1.2;margin:12px 0 8px;scroll-margin-top:90px}
+.sale-top{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px 14px}
+.sale-badge{background:var(--gold);color:#151323;padding:5px 10px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.sale-price{color:var(--gold);font-weight:750;font-size:1.05rem}
+.sale-meta{font-size:1rem;color:#f2f5fc}
+.sale-copy{max-width:620px;margin:10px auto 0;color:#c6d4e6}
+.sale-actions{display:flex;justify-content:center;margin-top:16px}
+.btn.buy-btn{flex:0 1 auto;min-width:min(100%,270px);min-height:54px;text-align:center;color:#111323;font-size:1.05rem}
+.btn.buy-soon{opacity:.85;cursor:default}
+.btn.small-buy{min-height:44px;font-size:.95rem}
+.free-books{margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12)}
+.free-title{font-size:.8rem;color:var(--muted);margin-bottom:8px}
+.free-links{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;font-size:.9rem}
+.free-links a{padding:5px 0}
+.publisher{margin-top:12px;font-size:.75rem;line-height:1.5}
+.publisher a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.footer-books{padding:8px 4px 16px;margin-bottom:14px;border-bottom:1px solid rgba(121,231,245,.12)}
+.footer-books h3{font-size:1.05rem;color:var(--text);margin-bottom:6px}
+.footer-books p{font-size:.86rem}
+.footer-books .publisher{font-size:.75rem}
+.result-book-jump{font-size:.86rem;margin:8px 0 14px;padding:10px 12px;border:1px solid rgba(255,216,138,.4);border-radius:8px;background:rgba(30,27,44,.9);color:#f2e6c9}
+@media(max-width:600px){
+ .book-sale{padding:18px 14px}
+ .hero-actions{flex-direction:column;gap:10px}
+ .hero-actions>*{width:100%}
+ .btn.buy-btn{width:100%}
+}
+.btn.buy-soon,.btn.buy-soon:disabled{background:rgba(255,216,138,.12);border:1px solid rgba(255,216,138,.55);color:var(--gold);opacity:1}
+body[data-screen="start"] .footer-books .sale-actions,body:not([data-screen]) .footer-books .sale-actions{display:none}
