@@ -7,17 +7,17 @@
 
   var T = {
     de: {
-      heroEyebrow: "WORK 2030 · MISSION 01", heroTitle: "Finde deine Nische.",
-      heroSub: "Deine Interessen + deine Erfahrung = dein Engpass, den du lösen kannst.",
-      heroLead: "Jedes Business hat einen Engpass. Wer ihn löst, schafft Wert. Der Scanner verbindet, was du gern machst, mit dem, was du schon kannst, und zeigt dir 3 bis 5 konkrete Ideen, wie du mit KI Probleme für andere löst.",
+      heroEyebrow: "WORK 2030 · ENGPASS-SCANNER V2", heroTitle: "Finde deine Nische.",
+      heroSub: "Mach aus dem, was du liebst und kannst, dein eigenes Angebot.",
+      heroLead: "Jedes Business hat einen Engpass. Finde heraus, welchen du mit deinen Interessen, deiner Erfahrung und KI lösen kannst.",
       start: "Scan starten", fact1: "3 Schritte · ca. 2 Minuten", fact2: "Läuft komplett in deinem Browser", fact3: "Keine Anmeldung, kein Tracking",
       step: "SCHRITT", s1Title: "Was interessiert dich?", s1Hint: "Tippe alles an, was dir Spaß macht. Mehrfachauswahl ist möglich.",
-      s1Free: "Oder beschreib es selbst", s1Ph: "z. B. Oldtimer schrauben, Brettspiele, Camping …",
+      s1Free: "Noch mehr Interessen? Schreib es hier auf (optional)", s1Ph: "z. B. Oldtimer schrauben, Brettspiele, Camping …",
       back: "Zurück", next: "Weiter", warn1: "Wähle mindestens ein Interesse oder schreib etwas dazu.",
       s2Title: "Was kannst du schon?", s2Hint: "Deine Stärken aus Job, Ausbildung und Alltag. Auch das, wofür andere dich um Hilfe bitten.",
-      s2Free: "Dein Hintergrund", s2Ph: "z. B. 8 Jahre Pflege, Ausbildung im Büro, organisiere gern …",
-      s2Posts: "Worüber postest du, wem folgst du?", s2PostsPh: "z. B. poste Golfvideos, folge Fitness-Coaches und KI-Kanälen …",
-      s2Social: "Social-Media-Link (optional)", s2SocialNote: "Der Scanner kann Profile nicht auslesen. Dein Link wird nur in den Analyse-Prompt für Grok übernommen, damit eine KI dort tiefer schauen kann, falls das Profil öffentlich ist.",
+      s2Free: "Dein Hintergrund (optional)", s2Ph: "z. B. 8 Jahre Pflege, Ausbildung im Büro, organisiere gern …",
+      s2Posts: "Worüber postest du, wem folgst du? (optional)", s2PostsPh: "z. B. poste Golfvideos, folge Fitness-Coaches und KI-Kanälen …",
+      s2Social: "Social-Media-Link (optional)", s2SocialNote: "Diese Seite liest keine Profile aus. Der Link kommt nur in deine Prompts, damit eine KI dort nachsehen kann, wenn du sie öffnest.",
       s3Title: "Wie willst du arbeiten?", pFace: "Gesicht vor der Kamera?", pFaceYes: "Ja, gern", pFaceNo: "Lieber ohne Gesicht", pAny: "Egal",
       pPlace: "Wo möchtest du arbeiten?", pLocal: "Lokal vor Ort", pOnline: "Online",
       pOffer: "Was möchtest du anbieten?", pService: "Dienstleistung", pProduct: "Produkt / digital",
@@ -27,29 +27,29 @@
       kCustomer: "Kunde", kBottle: "Engpass", kSolution: "Ultimate Solution", kFlow: "KI-Workflow", kTest: "Erster 7-Tage-Test",
       match: "PASSUNG", why: "Warum das passt:", exLabel: "Beispiel aus der Recherche:", exClaim: "laut Post von",
       comboTag: "NEU DEFINIEREN", comboTitle: "Deine Kombi-Idee",
-      promptTitle: "Tiefer gehen mit Grok", promptHint: "Dieser Prompt enthält deine Angaben. Kopiere ihn und füge ihn bei Grok ein, um eine persönliche Tiefenanalyse zu bekommen.",
+      promptTitle: "Alle Treffer gemeinsam vertiefen", promptHint: "Dieser Prompt fasst alle deine Treffer zusammen. Du kannst ihn bearbeiten, kopieren oder direkt in einer KI öffnen.",
       copy: "Prompt kopieren", copied: "Kopiert. Jetzt bei Grok einfügen.", copyFail: "Kopieren hat nicht geklappt. Markiere den Text und kopiere ihn selbst.", openGrok: "Grok öffnen",
       disclaimer: "Ehrlich gesagt: Das sind Ideen zum Testen, keine Garantie für Einkommen. Ob eine Nische trägt, zeigt sich erst in echten Gesprächen mit möglichen Kunden. Beispiele aus Posts sind Selbstaussagen der Autoren und wurden nicht unabhängig geprüft.",
       edit: "Angaben ändern", restart: "Neu starten",
-      footerBook: "Aus dem Buch WORK 2030 von Robin Brandt", footerLink: "Galaxy-Handbuch", legalTitle: "Hinweis zu Daten",
-      legalText: "Dieses Tool läuft vollständig in deinem Browser. Deine Eingaben werden nicht an einen Server gesendet, nicht gespeichert und nicht ausgewertet. Es gibt keine Cookies, kein Tracking und keine externen Schriftarten oder Skripte. Wenn du den Analyse-Prompt bei Grok einfügst, gelten dort die Bedingungen des jeweiligen Anbieters.",
+      footerBook: "Aus dem Buch WORK 2030 von Robin Brandt", footerLink: "Galaxy-Handbuch", legalTitle: "Impressum & Datenschutz",
+      legalText: "Dieses Tool läuft vollständig in deinem Browser. Deine Eingaben werden nicht gespeichert und bleiben auf deinem Gerät, bis du selbst einen Prompt kopierst oder in einer KI öffnest. Nur deine Einstellung für die Hintergrundanimation wird lokal in deinem Browser gespeichert. Für den Offline-Betrieb speichert der Browser die Dateien dieser Seite. Es gibt keine Cookies, kein Tracking und keine externen Schriftarten oder Skripte. Wenn du Grok, ChatGPT oder Gemini öffnest, gelten die Bedingungen des jeweiligen Anbieters.",
       stReady: "BEREIT", stScan: "SCANNT", stDone: "ERGEBNIS",
       scanSteps: ["SCANNE INTERESSEN …", "GLEICHE ERFAHRUNG AB …", "SUCHE ENGPÄSSE …", "BAUE ULTIMATE SOLUTIONS …", "PRÜFE BEISPIELE …"],
       profInterests: "Interessen", profSkills: "Stärken", profPrefs: "Rahmen", none: "keine Angabe",
       layers: ["", "Aufmerksamkeit", "Nachfrage", "Angebot", "Lieferung", "Bindung"]
     },
     en: {
-      heroEyebrow: "WORK 2030 · MISSION 01", heroTitle: "Find your niche.",
-      heroSub: "Your interests + your experience = the bottleneck you can solve.",
-      heroLead: "Every business has a bottleneck. Whoever solves it creates value. The scanner connects what you enjoy with what you already know and shows you 3 to 5 concrete ideas for solving other people's problems with AI.",
+      heroEyebrow: "WORK 2030 · BOTTLENECK SCANNER V2", heroTitle: "Find your niche.",
+      heroSub: "Turn what you love and what you can do into your own offer.",
+      heroLead: "Every business has a bottleneck. Discover which one you can solve with your interests, your experience and AI.",
       start: "Start scan", fact1: "3 steps · about 2 minutes", fact2: "Runs entirely in your browser", fact3: "No sign-up, no tracking",
       step: "STEP", s1Title: "What are you interested in?", s1Hint: "Tap everything you enjoy. You can pick several.",
-      s1Free: "Or describe it yourself", s1Ph: "e.g. restoring classic cars, board games, camping …",
+      s1Free: "More interests? Write them here (optional)", s1Ph: "e.g. restoring classic cars, board games, camping …",
       back: "Back", next: "Next", warn1: "Pick at least one interest or write something.",
       s2Title: "What can you already do?", s2Hint: "Your strengths from work, training and everyday life. Also what others ask you for help with.",
-      s2Free: "Your background", s2Ph: "e.g. 8 years in nursing, office training, good at organising …",
-      s2Posts: "What do you post about, whom do you follow?", s2PostsPh: "e.g. post golf videos, follow fitness coaches and AI channels …",
-      s2Social: "Social media link (optional)", s2SocialNote: "The scanner cannot read profiles. Your link is only added to the analysis prompt for Grok, so an AI can look deeper there if the profile is public.",
+      s2Free: "Your background (optional)", s2Ph: "e.g. 8 years in nursing, office training, good at organising …",
+      s2Posts: "What do you post about, whom do you follow? (optional)", s2PostsPh: "e.g. post golf videos, follow fitness coaches and AI channels …",
+      s2Social: "Social media link (optional)", s2SocialNote: "This page does not read profiles. The link is only included in your prompts so an AI can look at it if you open one.",
       s3Title: "How do you want to work?", pFace: "Face on camera?", pFaceYes: "Yes, happy to", pFaceNo: "Prefer no face", pAny: "No preference",
       pPlace: "Where do you want to work?", pLocal: "Local, on site", pOnline: "Online",
       pOffer: "What do you want to offer?", pService: "Service", pProduct: "Product / digital",
@@ -59,12 +59,12 @@
       kCustomer: "Customer", kBottle: "Bottleneck", kSolution: "Ultimate Solution", kFlow: "AI workflow", kTest: "First 7-day test",
       match: "MATCH", why: "Why it fits:", exLabel: "Example from research:", exClaim: "according to post by",
       comboTag: "REDEFINE", comboTitle: "Your combo idea",
-      promptTitle: "Go deeper with Grok", promptHint: "This prompt contains your inputs. Copy it and paste it into Grok for a personal deep analysis.",
+      promptTitle: "Explore all matches in depth", promptHint: "This prompt brings together all your matches. You can edit it, copy it or open it directly in an AI.",
       copy: "Copy prompt", copied: "Copied. Now paste it into Grok.", copyFail: "Copying failed. Select the text and copy it yourself.", openGrok: "Open Grok",
       disclaimer: "To be honest: these are ideas to test, not a guarantee of income. Whether a niche works only shows in real conversations with potential customers. Examples from posts are the authors' own claims and were not independently verified.",
       edit: "Change inputs", restart: "Start over",
-      footerBook: "From the book WORK 2030 by Robin Brandt", footerLink: "Galaxy handbook", legalTitle: "Note on data",
-      legalText: "This tool runs entirely in your browser. Your inputs are not sent to a server, not stored and not analysed. There are no cookies, no tracking and no external fonts or scripts. If you paste the analysis prompt into Grok, that provider's terms apply there.",
+      footerBook: "From the book WORK 2030 by Robin Brandt", footerLink: "Galaxy handbook", legalTitle: "Legal notice & privacy",
+      legalText: "This tool runs entirely in your browser. Your inputs are not saved and stay on your device until you copy a prompt or open it in an AI yourself. Only your background animation setting is saved locally in your browser. For offline use, the browser stores the files of this page. There are no cookies, no tracking and no external fonts or scripts. If you open Grok, ChatGPT or Gemini, that provider's terms apply.",
       stReady: "READY", stScan: "SCANNING", stDone: "RESULT",
       scanSteps: ["SCANNING INTERESTS …", "MATCHING EXPERIENCE …", "LOOKING FOR BOTTLENECKS …", "BUILDING ULTIMATE SOLUTIONS …", "CHECKING EXAMPLES …"],
       profInterests: "Interests", profSkills: "Strengths", profPrefs: "Setup", none: "not specified",
@@ -89,6 +89,7 @@
     $$("[data-ph]").forEach(function (el) { el.placeholder = t(el.getAttribute("data-ph")); });
     $("#langBtn").textContent = state.lang === "de" ? "EN" : "DE";
     renderChips();
+    if (window.ES_V2) { var cur = document.body.getAttribute("data-screen") || "start"; setTimeout(function () { window.ES_V2.changed(cur, false); }, 0); }
     if (state.result && !$("#screen-result").hidden) renderResults();
   }
 
@@ -126,7 +127,9 @@
   function setStatus(s) { status = s; $("#statusLabel").textContent = t(s === "ready" ? "stReady" : s === "scan" ? "stScan" : "stDone"); }
   function show(id) {
     ["start", "1", "2", "3", "scan", "result"].forEach(function (s) { $("#screen-" + s).hidden = s !== id; });
+    document.body.setAttribute("data-screen", id);
     window.scrollTo({ top: 0, behavior: "auto" });
+    if (window.ES_V2) window.ES_V2.changed(id, false);
   }
   function readText() {
     state.interestText = $("#interestText").value.trim();
@@ -358,12 +361,14 @@
       var why = whyText(x);
       return '<article class="panel card"><div class="rank"><span class="no mono">' + (L === "de" ? "TREFFER" : "MATCH") + " 0" + (i + 1) + '</span><span class="match mono">' + esc(t("match")) + " " + x.match + '%</span></div>' +
         "<h3>" + esc(lab(m.title)) + "</h3>" +
-        row(t("kCustomer"), lab(m.customer)) +
+        '<p class="card-summary">' + esc(lab(m.customer)) + '</p>' +
+        '<div class="offer-preview"><span class="mono">' + esc(t("kSolution")) + '</span><p>' + esc(lab(m.solution)) + '</p></div>' +
+        '<button class="btn primary work-btn top-work" type="button" data-work="' + i + '">' + (L === "de" ? "Mit diesem Treffer weiterarbeiten" : "Continue with this match") + ' <span aria-hidden="true">→</span></button>' +
+        '<details class="card-details"' + (i === 0 ? " open" : "") + '><summary>' + (L === "de" ? "Engpass, KI-Workflow und 7-Tage-Test" : "Bottleneck, AI workflow and 7-day test") + '</summary>' +
         row(t("kBottle"), lab(m.bottleneck)) +
-        row(t("kSolution"), lab(m.solution)) +
         row(t("kFlow"), lab(m.workflow)) +
         row(t("kTest"), lab(m.test)) +
-        exampleHtml(m.example) +
+        exampleHtml(m.example) + "</details>"  +
         (why ? '<p class="why">' + esc(t("why")) + " " + esc(why) + "</p>" : "") +
         "</article>";
     }).join("");
@@ -399,7 +404,7 @@
     var ct = comboText(c), box = $("#comboBox");
     if (!ct) { box.hidden = true; return; }
     box.hidden = false;
-    box.innerHTML = '<span class="tag mono">' + esc(t("comboTag")) + "</span><h3>" + esc(t("comboTitle")) + ": " + esc(ct.title) + '</h3><p style="margin-top:8px">' + esc(ct.text) + '</p><p class="why">' + esc(ct.test) + "</p>";
+    box.innerHTML = '<span class="tag mono">' + esc(t("comboTag")) + "</span><h3>" + esc(t("comboTitle")) + ": " + esc(ct.title) + '</h3><p style="margin-top:8px">' + esc(ct.text) + '</p><p class="why">' + esc(ct.test) + "</p><button class='btn primary work-btn' type='button' data-work='combo'>" + (state.lang === 'de' ? 'Mit dieser Kombi-Idee weiterarbeiten →' : 'Continue with this combo →') + "</button>";
   }
 
   function buildPrompt() {
@@ -438,7 +443,7 @@
 
   $("#copyBtn").addEventListener("click", function () {
     var txt = $("#promptOut").value;
-    function ok() { $("#copyNote").textContent = t("copied"); }
+    function ok() { $("#copyNote").textContent = state.lang === "de" ? "Prompt ist kopiert, einfach einfügen." : "Prompt copied, just paste it."; }
     function fail() { $("#promptOut").select(); $("#copyNote").textContent = t("copyFail"); }
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(ok, function () { legacy() ? ok() : fail(); });
     else legacy() ? ok() : fail();
@@ -455,47 +460,10 @@
     var iv = setInterval(function () {
       i++;
       if (i < steps.length) { $("#scanText").textContent = steps[i]; bar.style.width = (8 + i * 20) + "%"; }
-      else { clearInterval(iv); bar.style.width = "100%"; setTimeout(function () { renderResults(); setStatus("done"); show("result"); }, 250); }
-    }, reduce ? 80 : 480);
+      else { clearInterval(iv); bar.style.width = "100%"; setTimeout(function () { if (window.ES_V2) window.ES_V2.changed("scan", true); renderResults(); setStatus("done"); show("result"); }, 250); }
+    }, (reduce || (window.ES_SCENE && !window.ES_SCENE.enabled)) ? 80 : 400);
   }
 
-  /* ---------- background stars (DPR <= 1.5, pauses when hidden) ---------- */
-  (function stars() {
-    var c = $("#stars"), ctx = c.getContext("2d"), pts = [], raf = null, w = 0, h = 0;
-    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    function resize() {
-      var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      w = window.innerWidth; h = window.innerHeight;
-      c.width = Math.floor(w * dpr); c.height = Math.floor(h * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      var n = Math.min(140, Math.floor(w * h / 9000));
-      pts = [];
-      for (var i = 0; i < n; i++) pts.push({ x: Math.random() * w, y: Math.random() * h, r: Math.random() * 1.3 + 0.3, a: Math.random(), s: Math.random() * 0.02 + 0.004, v: Math.random() * 0.08 + 0.02 });
-      draw();
-    }
-    function draw() {
-      ctx.clearRect(0, 0, w, h);
-      pts.forEach(function (p) {
-        ctx.globalAlpha = 0.25 + 0.6 * Math.abs(Math.sin(p.a));
-        ctx.fillStyle = p.r > 1.2 ? "#ffe2a6" : "#bfefff";
-        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
-      });
-      ctx.globalAlpha = 1;
-    }
-    function tick() {
-      pts.forEach(function (p) { p.a += p.s; p.y += p.v; if (p.y > h) p.y = 0; });
-      draw(); raf = requestAnimationFrame(tick);
-    }
-    function start() { if (!raf && !reduce && !document.hidden) raf = requestAnimationFrame(tick); }
-    function stop() { if (raf) { cancelAnimationFrame(raf); raf = null; } }
-    window.addEventListener("resize", resize);
-    document.addEventListener("visibilitychange", function () {
-      document.body.classList.toggle("paused", document.hidden);
-      if (document.hidden) stop(); else start();
-    });
-    resize(); start();
-  })();
-
   applyLang();
-  window.ES = { state: state, compute: compute }; // for testing
+  window.ES = { state: state, compute: compute, bridge: { state: state, lab: lab, nameOf: nameOf, prefLabel: prefLabel, comboText: comboText, audience: AUDIENCE } };
 })();
